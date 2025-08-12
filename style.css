@@ -1,0 +1,4 @@
+:root{--bg:#fff;--fg:#111;--muted:#6c757d}
+body{background:var(--bg);color:var(--fg)}
+.card{border-radius:10px}
+.small-muted{color:var(--muted)}
